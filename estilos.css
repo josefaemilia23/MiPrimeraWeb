@@ -1,0 +1,31 @@
+/* Estilo general de la página */
+body{font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:lightpink
+}
+
+
+h1{color: rgb(255, 0, 76);}
+
+p{color: font size 18px;}
+
+
+
+/* Párrafo de presentación */
+p{ font-size:25px;
+
+}
+
+img{
+    width: 250px;
+    border-radius:20px;
+}
+/*Aplicamos estilos elementos que tengan la clase tarjeta*/
+.tarjeta{
+    background-color: rgb(250, 71, 116);
+    padding: 20;
+/*Creamos un espacio alrededor de la tarjeta*/
+    margin: 30px;
+     border-radius:20px;
+}
+}
